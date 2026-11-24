@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hossamcreative1-ops.github.io/Personal-Web-/sitemap.xml
