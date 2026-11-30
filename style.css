@@ -216,3 +216,10 @@ section{padding:72px 0}
 }
 
 .ar-line{margin-top:8px;font-size:13px;color:var(--text-muted)}
+
+/* language switch, WhatsApp */
+.lang a{border:1px solid var(--border);border-radius:99px;padding:4px 12px;color:var(--accent)!important;font-family:Cairo,system-ui,sans-serif}
+@media(max-width:620px){nav ul li.keep{display:list-item!important}nav ul li:not(.keep){display:none!important}nav ul{gap:12px}}
+.wa-float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:40;box-shadow:0 8px 24px rgba(0,0,0,.45);transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}.wa-float svg{width:28px;height:28px;stroke:#fff;fill:none}
+.wa-float[hidden]{display:none}

@@ -10,8 +10,9 @@ const CONFIG = {
     title: "Visual Content Creator",
     tagline: "Social Media Design · Reels Editing · Meta Ads",
     subtag: "Turning ideas into tangible results",
-    bio: "بساعد العلامات التجارية على تقديم محتوى بصري جذاب من خلال تصميمات السوشيال ميديا، مع دعم المحتوى بالفيديو والإعلانات الرقمية.",
+    bio: "I’m Hossam, a visual content creator. I design social media content, edit Reels that hold attention, and run Meta Ads that are built to be measured.",
     email: "hossam.creative1@gmail.com",
+    phone: "+20 121 244 1628",
     location: "Egypt",
   },
 
@@ -30,6 +31,7 @@ const CONFIG = {
   },
 
   social: {
+    whatsapp:  "https://wa.me/201212441628",
     behance:   "https://www.behance.net/ef55c0e3",
     linkedin:  "",
     instagram: "https://www.instagram.com/hossamcreative1/",
@@ -68,6 +70,13 @@ const CONFIG = {
     eyebrow: "Case study · Personal project",
     title: "GAZA — From Ashes, We Rise",
     lead: "One poster, from a blank page to the final version: how I planned it, reviewed it and refined it.",
+    flow: [
+      { n: 1, ar: "الفكرة",        en: "Idea",        sub: "على حسب مود التصميم", chips: ["حزين", "سعيد", "بسيط", "كلاسيك"] },
+      { n: 2, ar: "كلمات مفتاحية", en: "Keywords",    sub: "نوع التصميم",          chips: ["سوشيال", "بوستر", "بروشور", "فلاير"] },
+      { n: 3, ar: "تغذية بصرية",   en: "Visual feed", sub: "المنصات",              chips: ["انستجرام", "بنترست", "بيهانس"] },
+      { n: 4, ar: "Moodboard",     en: "Moodboard",   sub: "جمع الأفكار",          chips: [] },
+      { n: 5, ar: "الاسكتش",       en: "Sketch",      sub: "رسم التخطيط قبل التفاصيل", chips: [] }
+    ],
     steps: [
       { t: "Idea",       d: "Define the message first, then the keywords and the design type: social post, poster or flyer." },
       { t: "Mood board", d: "Collect visual references from Instagram, Behance and Pinterest, and note the sources." },
@@ -78,7 +87,7 @@ const CONFIG = {
     after:  { src: "d2.jpg", label: "Final" },
     diff: "Drag the slider. The final version has warmer light, rays on the child, birds in the sky, a glowing flag and a line about hope instead of loss.",
     gallery: [
-      { src: "g2.jpg", title: "Planning notes", note: "Keywords, design type, mood board and sources" },
+      { src: "g2.jpg", title: "Planning sketch", note: "My handwritten plan: idea, keywords, moodboard, sketch" },
       { src: "g3.jpg", title: "Review marks",   note: "What I marked to fix on the first version" }
     ]
   },

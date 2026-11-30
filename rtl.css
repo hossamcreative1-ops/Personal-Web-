@@ -1,0 +1,33 @@
+/* Arabic (RTL) overrides — loaded only by ar.html */
+html[dir=rtl] body{font-family:Cairo,system-ui,-apple-system,"Segoe UI",sans-serif}
+html[dir=rtl] .script{font-family:Lalezar,sans-serif;font-style:normal;text-decoration:underline wavy var(--accent);text-underline-offset:.22em;text-decoration-thickness:2px}
+html[dir=rtl] .eyebrow,html[dir=rtl] nav ul{letter-spacing:0;font-family:Cairo,system-ui,sans-serif;text-transform:none}
+html[dir=rtl] .eyebrow{font-size:13px}
+html[dir=rtl] nav ul{font-size:14px}
+html[dir=rtl] .mq,html[dir=rtl] .ba{direction:ltr}
+html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3{line-height:1.25;letter-spacing:0}
+html[dir=rtl] .hero p,html[dir=rtl] .lead{line-height:1.95}
+html[dir=rtl] .hero p[dir=auto],html[dir=rtl] .hero p{width:auto}
+html[dir=rtl] .tag i{margin-right:0;margin-left:7px}
+html[dir=rtl] .btn svg{margin-right:0;margin-left:8px}
+html[dir=rtl] .card.main::after{right:auto;left:16px}
+html[dir=rtl] .pix div{border-left:0;border-right:3px solid var(--accent);padding:4px 16px 4px 0}
+html[dir=rtl] .steps{border-left:0;border-right:2px solid var(--border);margin-left:0;margin-right:6px}
+html[dir=rtl] .steps li{padding:0 22px 22px 0}
+html[dir=rtl] .steps li::before{left:auto;right:-7px}
+html[dir=rtl] .ai-text li{border-left:0;border-right:3px solid var(--accent);padding:2px 14px 2px 0}
+html[dir=rtl] .cam{left:auto;right:14px}
+html[dir=rtl] .phone .cam{left:auto;right:14px}
+html[dir=rtl] .snd{right:auto;left:14px}
+html[dir=rtl] .wa-float{right:auto;left:16px}
+html[dir=rtl] .contact{text-align:center}
+html[dir=rtl] #contactForm{text-align:right}
+html[dir=rtl] .blob{right:auto;left:-120px}
+html[dir=rtl] .work figcaption{text-align:right}
+html[dir=rtl] .st .en{text-align:left}
+html[dir=rtl] .mail{font-family:ui-monospace,monospace;direction:ltr}
+@media(min-width:900px){
+  html[dir=rtl] .contact{text-align:right}
+  html[dir=rtl] .hero h1{max-width:10em}
+  html[dir=rtl] .hero-photo::before{left:-6%;right:-6%}
+}
